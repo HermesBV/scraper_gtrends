@@ -1,0 +1,57 @@
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Test, lint, and type-check caches
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local
+secrets.*
+
+# Logs and runtime output
+*.log
+logs/
+tmp/
+temp/
+
+# Scraper outputs and local datasets
+data/
+output/
+outputs/
+exports/
+downloads/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# IDE/editor and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
