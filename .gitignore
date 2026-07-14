@@ -32,6 +32,10 @@ htmlcov/
 *.local
 secrets.*
 
+# Local agent instructions
+AGENTS.md
+.agents/
+
 # Logs and runtime output
 *.log
 logs/
@@ -44,6 +48,9 @@ output/
 outputs/
 exports/
 downloads/
+*.xlsx
+*.xlsm
+~$*.xlsx
 
 # Notebooks
 .ipynb_checkpoints/
